@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALONZA 26 | Department of Mathematics</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+  <a href="#home" class="logo">
+    ALONZA <span>26</span>
+  </a>
+
+  <nav>
+    <a href="#home" data-page="home">Home</a>
+    <a href="#about" data-page="about">About</a>
+    <a href="#events" data-page="events">Events</a>
+    <a href="#schedule" data-page="schedule">Schedule</a>
+    <a href="#gallery" data-page="gallery">Gallery</a>
+    <a href="#team" data-page="team">Our Team</a>
+    <a href="#contact" data-page="contact">Contact</a>
+  </nav>
+
+  <a href="#register" class="nav-button">
+    Register
+  </a>
+
+</header>
+
+<main>
+
+  <!-- ==================== 1. HOME ==================== -->
+  <section id="home" class="hero">
+    <!-- Top-Right Corner Geometric Animation -->
+    <div class="geo-corner geo-top-right" id="geoTopRight" aria-hidden="true">
+      <svg class="geo-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="300" r="260" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="8 8" opacity="0.45" class="geo-spin-slow" />
+        <circle cx="300" cy="300" r="210" fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.3" />
+        <polygon points="300,85 486,192 486,408 300,515 114,408 114,192"
+                 fill="none" stroke="#d4af37" stroke-width="1.5" opacity="0.45" class="geo-spin-reverse" />
+        <polygon points="300,105 469,397 131,397"
+                 fill="none" stroke="#f5e6c8" stroke-width="1.2" opacity="0.35" class="geo-spin-slow" />
+        <circle cx="300" cy="300" r="100" fill="none" stroke="#d4af37" stroke-width="1" opacity="0.35" />
+      </svg>
+    </div>
+
+    <!-- Bottom-Left Corner Geometric Animation -->
+    <div class="geo-corner geo-bottom-left" id="geoBottomLeft" aria-hidden="true">
+      <svg class="geo-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="300" cy="300" r="250" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-dasharray="6 10" opacity="0.4" class="geo-spin-reverse" />
+        <rect x="165" y="165" width="270" height="270"
+              fill="none" stroke="#d4af37" stroke-width="1.4" opacity="0.4" class="geo-spin-slow" />
+        <rect x="165" y="165" width="270" height="270" transform="rotate(45 300 300)"
+              fill="none" stroke="#f5e6c8" stroke-width="1.2" opacity="0.35" class="geo-spin-reverse" />
+        <line x1="300" y1="30" x2="300" y2="570" stroke="#d4af37" stroke-width="0.9" opacity="0.25" />
+        <line x1="20" y1="300" x2="570" y2="300" stroke="#d4af37" stroke-width="0.9" opacity="0.25" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <p class="tagline">
+        MES MAMPAD COLLEGE • DEPARTMENT OF MATHEMATICS
+      </p>
+
+      <!-- EVENT COUNTDOWN -->
+      <div class="countdown-wrapper" id="countdown">
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <h1>ALONZA <span>26</span></h1>
+
+      <h2>Where Mathematics Meets Imagination</h2>
+
+      <p>
+        A celebration of numbers, logic, creativity
+        and mathematical excellence.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#events" class="primary-btn">
+          Explore Competitions
+        </a>
+
+        <a href="#register" class="secondary-btn">
+          Register Now
+        </a>
+      </div>
+    </div>
+
+    <div class="math-symbols">
+      ∑ &nbsp; π &nbsp; ∞ &nbsp; ∫ &nbsp; √ &nbsp; ∆
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-heading">
+      <p>WELCOME TO ALONZA 26</p>
+      <h2>Think Beyond Numbers</h2>
+    </div>
+
+    <div class="about-content">
+      ALONZA 26 brings together mathematics,
+      innovation, creativity and teamwork.
+      Join us for an exciting celebration
+      organised by the Department of Mathematics.
+    </div>
+
+    <div class="home-links">
+      <a href="#events">Explore Events →</a>
+      <a href="#schedule">View Schedule →</a>
+      <a href="#gallery">Explore Gallery →</a>
+    </div>
+  </section>
+
+  <!-- ==================== 2. ABOUT ==================== -->
+  <section id="about" class="section page-banner about-glass-bg"
+           style="position: relative;
+                  background-image: linear-gradient(rgba(5, 5, 6, 0.55), rgba(5, 5, 6, 0.78)),
+                                    url('https://drive.google.com/thumbnail?id=1BhC2oEYKsTH8nIKWmfRGyQIawhN3db_D&sz=w1600');
+                  background-size: cover;
+                  background-position: center top;
+                  background-attachment: fixed;
+                  padding-top: 110px;
+                  padding-bottom: 100px;">
+
+    <div class="section-heading" style="position: relative; z-index: 2;">
+      <p style="color: #d4af37; text-shadow: 0 2px 8px rgba(0,0,0,0.8);">GET TO KNOW US</p>
+      <h2 style="color: #ffffff; text-shadow: 0 2px 12px rgba(0,0,0,0.85);">About ALONZA 26</h2>
+    </div>
+
+    <div class="content-card"
+         style="position: relative;
+                z-index: 2;
+                background: rgba(11, 11, 12, 0.74);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border: 1px solid rgba(212, 175, 55, 0.4);
+                border-top: 4px solid #d4af37;
+                box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);">
+
+      <h3 style="color: #d4af37; font-size: 24px;">Where Mathematics Meets Imagination</h3>
+
+      <p style="color: #f4f4f5;">
+        ALONZA 26 is a departmental programme organised
+        by the Department of Mathematics,
+        MES Mampad College (Autonomous).
+      </p>
+
+      <p style="color: #e4e4e7;">
+        The programme aims to bring students together
+        through mathematical knowledge, logical thinking,
+        creativity, innovation and teamwork.
+      </p>
+
+      <p style="color: #e4e4e7;">
+        It provides an opportunity for students to
+        explore mathematics beyond classrooms and
+        participate in engaging academic activities.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ==================== 3. EVENTS ==================== -->
+  <section id="events" class="section page-banner">
+
+    <div class="section-heading">
+      <p>COMPETITIONS &amp; ATTRACTIONS</p>
+      <h2>ALONZA 26 Events</h2>
+      <p>Hover over each event card to preview the action and explore what awaits you.</p>
+    </div>
+
+    <div class="event-container">
+
+      <!-- 1. TREASURE HUNT -->
+      <div class="event-card card-treasure" style="--delay: 0.05s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <polygon points="10,18 24,14 40,19 54,15 54,47 40,51 24,46 10,50"
+                     fill="#f5e6c8" stroke="#d4af37" stroke-width="2" stroke-linejoin="round"/>
+            <line x1="24" y1="14" x2="24" y2="46" stroke="#9a7b1c" stroke-width="1.2" opacity="0.5"/>
+            <line x1="40" y1="19" x2="40" y2="51" stroke="#9a7b1c" stroke-width="1.2" opacity="0.5"/>
+            <path d="M16,40 Q26,30 33,36 T45,31" fill="none" stroke="#141416" stroke-width="2" stroke-dasharray="3 3"/>
+            <line x1="42" y1="28" x2="48" y2="34" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+            <line x1="48" y1="28" x2="42" y2="34" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+            <g class="pin-group">
+              <path d="M45,12 C39.5,12 35,16.5 35,22 C35,28.5 45,35 45,35 C45,35 55,28.5 55,22 C55,16.5 50.5,12 45,12 Z"
+                    fill="#dc2626" stroke="#ffffff" stroke-width="1.5"/>
+              <circle cx="45" cy="21" r="3.5" fill="#ffffff"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Treasure Hunt</h3>
+        <p>
+          Decode mathematical riddles, follow hidden campus clues, and race against time to uncover the final prize.
+        </p>
+        <span class="event-status">Team Quest</span>
+      </div>
+
+      <!-- 2. MATH RELAY -->
+      <div class="event-card card-relay" style="--delay: 0.14s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <line x1="8" y1="22" x2="20" y2="22" stroke="#d4af37" stroke-width="2" stroke-linecap="round" class="speed-line"/>
+            <line x1="6" y1="30" x2="18" y2="30" stroke="#f5e6c8" stroke-width="2" stroke-linecap="round" class="speed-line"/>
+            <line x1="8" y1="50" x2="56" y2="50" stroke="#d4af37" stroke-width="2.2" stroke-dasharray="6 4" class="track-line"/>
+            <g class="stickman-body">
+              <circle cx="36" cy="15" r="4.5" fill="#f5e6c8" stroke="#d4af37" stroke-width="1.5"/>
+              <line x1="35" y1="20" x2="31" y2="34" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round"/>
+              <polyline points="34,23 26,27 23,22" fill="none" stroke="#a1a1aa" stroke-width="2.2" stroke-linecap="round" class="stickman-arm-back"/>
+              <polyline points="31,34 24,41 19,47" fill="none" stroke="#a1a1aa" stroke-width="2.4" stroke-linecap="round" class="stickman-leg-back"/>
+              <polyline points="31,34 39,40 43,48" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" class="stickman-leg-front"/>
+              <g class="stickman-arm-front">
+                <polyline points="34,23 42,26 47,21" fill="none" stroke="#ffffff" stroke-width="2.3" stroke-linecap="round"/>
+                <line x1="44" y1="24" x2="52" y2="17" stroke="#ef4444" stroke-width="3.2" stroke-linecap="round"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+        <h3>Math Relay</h3>
+        <p>
+          Pass the baton by solving rapid-fire math problems—speed and accuracy determine which team crosses first.
+        </p>
+        <span class="event-status">Speed &amp; Logic</span>
+      </div>
+
+      <!-- 3. HUMAN LUDO -->
+      <div class="event-card card-ludo" style="--delay: 0.23s;">
+        <div class="event-icon ludo-stage">
+          <div class="die-3d">
+            <div class="die-face face-1"><span class="pip center"></span></div>
+            <div class="die-face face-2"><span class="pip top-left"></span><span class="pip bot-right"></span></div>
+            <div class="die-face face-3"><span class="pip top-left"></span><span class="pip center"></span><span class="pip bot-right"></span></div>
+            <div class="die-face face-4"><span class="pip top-left"></span><span class="pip top-right"></span><span class="pip bot-left"></span><span class="pip bot-right"></span></div>
+            <div class="die-face face-5"><span class="pip top-left"></span><span class="pip top-right"></span><span class="pip center"></span><span class="pip bot-left"></span><span class="pip bot-right"></span></div>
+            <div class="die-face face-6"><span class="pip top-left"></span><span class="pip top-right"></span><span class="pip mid-left"></span><span class="pip mid-right"></span><span class="pip bot-left"></span><span class="pip bot-right"></span></div>
+          </div>
+        </div>
+        <h3>Human Ludo</h3>
+        <p>
+          Step onto a life-sized Ludo board where players become the tokens, strategy meets chance, and every roll shifts the game.
+        </p>
+        <span class="event-status">Live Board Game</span>
+      </div>
+
+      <!-- 4. RUBIK'S CUBE -->
+      <div class="event-card card-cube" style="--delay: 0.32s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <rect x="13" y="13" width="38" height="38" rx="4" fill="#0b0b0c" stroke="#d4af37" stroke-width="2"/>
+            <rect x="16" y="16" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-1"/>
+            <rect x="27.25" y="16" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-2"/>
+            <rect x="38.5" y="16" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-3"/>
+            <rect x="16" y="27.25" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-4"/>
+            <rect x="27.25" y="27.25" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-5"/>
+            <rect x="38.5" y="27.25" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-6"/>
+            <rect x="16" y="38.5" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-7"/>
+            <rect x="27.25" y="38.5" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-8"/>
+            <rect x="38.5" y="38.5" width="9.5" height="9.5" rx="1.5" class="cube-tile ct-9"/>
+          </svg>
+        </div>
+        <h3>Rubik's Cube</h3>
+        <p>
+          Twist, turn, and algorithmically solve the 3×3 cube against the clock in an intense test of spatial memory and finger speed.
+        </p>
+        <span class="event-status">Speedcubing</span>
+      </div>
+
+      <!-- 5. GEOMETRIC SHAPES -->
+      <div class="event-card card-geo" style="--delay: 0.41s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <polygon points="32,12 50,44 14,44" fill="none" stroke="#d4af37" stroke-width="2.2" stroke-linejoin="round" class="geo-drawn-shape"/>
+            <circle cx="32" cy="33" r="11" fill="none" stroke="#f5e6c8" stroke-width="1.8" class="geo-drawn-circle"/>
+            <g class="set-square-tool">
+              <polygon points="12,50 36,50 12,26" fill="rgba(212, 175, 55, 0.25)" stroke="#ffffff" stroke-width="1.6" stroke-linejoin="round"/>
+              <polygon points="16,46 27,46 16,35" fill="#0b0b0c"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Geometric Shapes</h3>
+        <p>
+          Construct intricate patterns, symmetry puzzles, and precision models using pure geometric intuition.
+        </p>
+        <span class="event-status">Design &amp; Symmetry</span>
+      </div>
+
+      <!-- 6. VR EXPERIENCE -->
+      <div class="event-card card-vr" style="--delay: 0.50s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <circle cx="32" cy="30" r="22" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4" class="vr-aura"/>
+            <circle cx="32" cy="28" r="12" fill="#f5e6c8"/>
+            <path d="M18,50 C18,41 46,41 46,50" fill="#d4af37"/>
+            <g class="vr-headset">
+              <rect x="17" y="22" width="30" height="12" rx="4" fill="#141416" stroke="#d4af37" stroke-width="1.8"/>
+              <rect x="20" y="25" width="24" height="6" rx="2" fill="#38bdf8" class="vr-visor-screen"/>
+            </g>
+          </svg>
+        </div>
+        <h3>VR Experience</h3>
+        <p>
+          Step inside immersive 3D virtual worlds, interactive simulations, and next-gen spatial challenges.
+        </p>
+        <span class="event-status">Virtual Reality</span>
+      </div>
+
+      <!-- 7. eFOOTBALL (PLAYSTATION) -->
+      <div class="event-card card-efootball" style="--delay: 0.59s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <g class="ps-controller">
+              <path d="M18,24 L46,24 C51,24 55,31 54,41 C53,46 49,47 46,43 L41,37 L23,37 L18,43 C15,47 11,46 10,41 C9,31 13,24 18,24 Z"
+                    fill="#f5e6c8" stroke="#d4af37" stroke-width="1.8" stroke-linejoin="round"/>
+              <rect x="26" y="24" width="12" height="3" rx="1.5" fill="#38bdf8" class="ps-lightbar"/>
+              <rect x="16" y="30" width="6" height="2" fill="#141416"/>
+              <rect x="18" y="28" width="2" height="6" fill="#141416"/>
+              <circle cx="45" cy="28" r="1.5" fill="#22c55e" class="pb-1"/>
+              <circle cx="48" cy="31" r="1.5" fill="#ef4444" class="pb-2"/>
+              <circle cx="45" cy="34" r="1.5" fill="#3b82f6" class="pb-3"/>
+              <circle cx="42" cy="31" r="1.5" fill="#ec4899" class="pb-4"/>
+            </g>
+          </svg>
+        </div>
+        <h3>eFootball (PlayStation)</h3>
+        <p>
+          Compete head-to-head on PlayStation in high-stakes knockout matches for the ALONZA 26 championship title.
+        </p>
+        <span class="event-status">Esports Arena</span>
+      </div>
+
+      <!-- 8. CHESS -->
+      <div class="event-card card-chess" style="--delay: 0.68s;">
+        <div class="event-icon">
+          <svg viewBox="0 0 64 64" class="custom-icon" aria-hidden="true">
+            <rect x="12" y="42" width="40" height="10" rx="2" fill="#141416" stroke="#d4af37" stroke-width="1.8"/>
+            <rect x="14" y="44" width="9" height="6" fill="#d4af37" opacity="0.85"/>
+            <rect x="32" y="44" width="9" height="6" fill="#d4af37" opacity="0.85"/>
+            <rect x="41" y="44" width="9" height="6" fill="#ef4444" class="chess-target-sq"/>
+            <g class="chess-knight">
+              <rect x="20" y="37" width="22" height="4" rx="1.5" fill="#d4af37"/>
+              <path d="M23,37 L25,26 C22,25 20,22 21,18 C22,14 27,11 32,11 L34,8 L36,12 C40,14 42,18 41,23 C40,26 37,27 34,27 L37,37 Z"
+                    fill="#f5e6c8" stroke="#d4af37" stroke-width="1.8" stroke-linejoin="round"/>
+              <circle cx="27" cy="17" r="1.4" fill="#141416"/>
+            </g>
+          </svg>
+        </div>
+        <h3>Chess</h3>
+        <p>
+          Outthink your opponent on the 64 squares in fast-paced tactical matches where every move counts.
+        </p>
+        <span class="event-status">Strategy Arena</span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== 4. SCHEDULE ==================== -->
+  <section id="schedule" class="section page-banner">
+
+    <div class="section-heading">
+      <p>PLAN YOUR EXPERIENCE</p>
+      <h2>Programme Schedule</h2>
+    </div>
+
+    <div class="schedule-coming">
+
+      <div class="schedule-icon">📅</div>
+
+      <h3>Schedule Will Be Announced Soon!</h3>
+
+      <p>
+        We are preparing an exciting lineup of events
+        for ALONZA 26 on December 14, 2026.
+        The complete programme schedule,
+        including event timings and activities,
+        will be published soon.
+      </p>
+
+      <a href="https://www.instagram.com/alonza.26/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="instagram-button">
+        Follow Us on Instagram
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== 5. GALLERY ==================== -->
+  <section id="gallery" class="section page-banner"
+           style="position: relative;
+                  background-image: linear-gradient(rgba(5, 5, 6, 0.55), rgba(5, 5, 6, 0.78)),
+                                    url('https://drive.google.com/thumbnail?id=1BhC2oEYKsTH8nIKWmfRGyQIawhN3db_D&sz=w1600');
+                  background-size: cover;
+                  background-position: center top;
+                  background-attachment: fixed;
+                  padding-top: 110px;
+                  padding-bottom: 100px;">
+
+    <div class="section-heading" style="position: relative; z-index: 2;">
+      <p style="color: #d4af37; text-shadow: 0 2px 8px rgba(0,0,0,0.8);">OUR MEMORIES</p>
+      <h2 style="color: #ffffff; text-shadow: 0 2px 12px rgba(0,0,0,0.85);">ALONZA Gallery</h2>
+      <p style="color: #e4e4e7; font-weight: normal; letter-spacing: 0.5px; text-shadow: 0 2px 8px rgba(0,0,0,0.8);">
+        Moments, memories and celebrations.
+      </p>
+    </div>
+
+    <div class="content-card"
+         style="position: relative;
+                z-index: 2;
+                max-width: 1050px;
+                background: rgba(11, 11, 12, 0.74);
+                backdrop-filter: blur(12px);
+                -webkit-backdrop-filter: blur(12px);
+                border: 1px solid rgba(212, 175, 55, 0.4);
+                border-top: 4px solid #d4af37;
+                box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);">
+
+      <div class="gallery-container">
+
+        <div class="gallery-card" style="background: rgba(20, 20, 22, 0.85); border: 1px solid rgba(212, 175, 55, 0.35);">
+          <img src="https://drive.google.com/thumbnail?id=1K7ihMUWXt6Wve1CyXnF568U2rSMxvsNE&sz=w1000"
+               alt="ALONZA Gallery Photo 1"
+               loading="lazy"
+               style="height: 260px;">
+        </div>
+
+        <div class="gallery-card" style="background: rgba(20, 20, 22, 0.85); border: 1px solid rgba(212, 175, 55, 0.35);">
+          <img src="https://drive.google.com/thumbnail?id=1WLKlRXaZLCelkfIuuBtkO_1GFZD6vRP3&sz=w1000"
+               alt="ALONZA Gallery Photo 2"
+               loading="lazy"
+               style="height: 260px;">
+        </div>
+
+        <div class="gallery-card" style="background: rgba(20, 20, 22, 0.85); border: 1px solid rgba(212, 175, 55, 0.35);">
+          <img src="https://drive.google.com/thumbnail?id=119N-k5wfb21A3-QYebub_EAK1R3gqyhx&sz=w1000"
+               alt="ALONZA Gallery Photo 3"
+               loading="lazy"
+               style="height: 260px;">
+        </div>
+
+      </div>
+
+      <div class="gallery-instagram">
+        <a href="https://www.instagram.com/alonza.26/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="instagram-button">
+          View More Photos on Instagram ↗
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== 6. OUR TEAM ==================== -->
+  <section id="team" class="section page-banner">
+
+    <div class="section-heading">
+      <p>ORGANIZING COMMITTEE</p>
+      <h2>Meet the ALONZA 26 Team</h2>
+      <p>The student leaders and committee heads behind ALONZA 26.</p>
+    </div>
+
+    <div class="team-container">
+
+      <!-- 1. MAIN CONVENORS: Ramees & Shinas -->
+      <div class="team-card team-featured" style="--delay: 0.05s;">
+        <div class="team-math-mark">∑</div>
+        <span class="team-badge">LEADERSHIP</span>
+        <h3>Main Convenors</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1XPeHtxo2Pwhxwl6G3Nnt8AJ1Cu4LSHFb&amp;sz=w400" alt="Ramees" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Ramees</h4>
+            <span class="member-role">Main Convenor</span>
+          </div>
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1gxxkoUhxUJGs37qBa1ED09ojPpotwQgx&amp;sz=w400" alt="Shinas" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Shinas</h4>
+            <span class="member-role">Main Convenor</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 2. TREASURER: Muneer & Saniya -->
+      <div class="team-card" style="--delay: 0.14s;">
+        <div class="team-math-mark">π</div>
+        <span class="team-badge">FINANCE</span>
+        <h3>Treasurer</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1SnsVRVmRSMFf_JbmhhRp-kLjZTbl9a_e&amp;sz=w400" alt="Muneer" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Muneer</h4>
+            <span class="member-role">Treasurer</span>
+          </div>
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1n-DoBgnHfusY58t3vvVfKwHBqDtxgFWX&amp;sz=w400" alt="Saniya" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Saniya</h4>
+            <span class="member-role">Treasurer</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 3. PROGRAMME COMMITTEE: Ruba & Sneha -->
+      <div class="team-card" style="--delay: 0.22s;">
+        <div class="team-math-mark">∫</div>
+        <span class="team-badge">EVENTS</span>
+        <h3>Programme Committee</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1_H2dIFaS1KndGEqUO4VMnk0NQQRHSsrm&amp;sz=w400" alt="Ruba" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Ruba</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1Hk0DuPqILPykwqMHQ-EN_DY4ynhfUsRM&amp;sz=w400" alt="Sneha" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Sneha</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 4. GAMES COMMITTEE: Edwin & Shamiya -->
+      <div class="team-card" style="--delay: 0.30s;">
+        <div class="team-math-mark">Δ</div>
+        <span class="team-badge">ARENA</span>
+        <h3>Games Committee</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <span class="photo-fallback" style="display:flex;">E</span>
+              </div>
+            </div>
+            <h4>Edwin</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1TUC8cUSIdi7NLrAJTJB3Mek78XmiJ8fB&amp;sz=w400" alt="Shamiya" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Shamiya</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 5. DECOR COMMITTEE: Dhiya & Farha -->
+      <div class="team-card" style="--delay: 0.38s;">
+        <div class="team-math-mark">∞</div>
+        <span class="team-badge">DESIGN</span>
+        <h3>Decor Committee</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1pYfnEQw6IDT6We3L0YVr7UdtzviIUs-T&amp;sz=w400" alt="Dhiya" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Dhiya</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <span class="photo-fallback" style="display:flex;">F</span>
+              </div>
+            </div>
+            <h4>Farha</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 6. MEDIA COMMITTEE: Amen -->
+      <div class="team-card" style="--delay: 0.46s;">
+        <div class="team-math-mark">θ</div>
+        <span class="team-badge">DIGITAL</span>
+        <h3>Media Committee</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <img src="https://drive.google.com/thumbnail?id=1R54fzOvp6b60aA9C2wsAE0-UIE9FTzWq&amp;sz=w400" alt="Amen" referrerpolicy="no-referrer">
+              </div>
+            </div>
+            <h4>Amen</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- 7. PROMOTION COMMITTEE -->
+      <div class="team-card" style="--delay: 0.54s;">
+        <div class="team-math-mark">λ</div>
+        <span class="team-badge">OUTREACH</span>
+        <h3>Promotion Committee</h3>
+        <div class="team-members-row">
+
+          <div class="member-slot">
+            <div class="member-photo-ring">
+              <div class="member-photo-box">
+                <span class="photo-fallback" style="display:flex;">P</span>
+              </div>
+            </div>
+            <h4>Coordinator Name</h4>
+            <span class="member-role">Coordinator</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ==================== 7. REGISTER ==================== -->
+  <section id="register" class="section page-banner registration">
+
+    <div class="section-heading">
+      <p>JOIN THE CELEBRATION</p>
+      <h2>Event Registration</h2>
+      <p>Fill in your details and select one or more ALONZA 26 events below.</p>
+    </div>
+
+    <form id="registrationForm">
+      <div class="form-grid">
+
+        <div class="form-group">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number (WhatsApp) *</label>
+          <input type="tel" id="phone" name="phone" placeholder="e.g. 9876543210" pattern="[0-9]{10}" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="college">College / Institution Name *</label>
+          <input type="text" id="college" name="college" placeholder="e.g. MES Mampad College" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="department">Department &amp; Semester *</label>
+          <input type="text" id="department" name="department" placeholder="e.g. BSc Mathematics - 5th Sem" required>
+        </div>
+
+        <div class="form-group full-width">
+          <label>Select Events (Choose 1 or More) *</label>
+          <div class="event-checkbox-grid" id="eventCheckboxes">
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Treasure Hunt">
+              <span>🗺️ Treasure Hunt</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Math Relay">
+              <span>🏃‍♂️ Math Relay</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Human Ludo">
+              <span>🎲 Human Ludo</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Rubik's Cube">
+              <span>🧊 Rubik's Cube</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Geometric Shapes">
+              <span>📐 Geometric Shapes</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="VR Experience">
+              <span>🥽 VR Experience</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="eFootball (PlayStation)">
+              <span>🎮 eFootball (PlayStation)</span>
+            </label>
+            <label class="event-check-pill">
+              <input type="checkbox" name="events" value="Chess">
+              <span>♟️ Chess</span>
+            </label>
+          </div>
+        </div>
+
+      </div>
+
+      <button type="submit" id="submitButton" class="primary-btn submit-btn">
+        Submit Registration
+      </button>
+
+      <p id="formMessage"></p>
+    </form>
+
+  </section>
+
+  <!-- ==================== 8. CONTACT ==================== -->
+  <section id="contact" class="section page-banner">
+
+    <div class="section-heading">
+      <p>GET IN TOUCH</p>
+      <h2>Contact Us</h2>
+      <p>Have questions about ALONZA 26? Reach out to our team.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <div class="content-card">
+        <div class="event-icon">🏛️</div>
+        <h3>Venue</h3>
+        <p>Department of Mathematics<br>MES Mampad College (Autonomous)</p>
+        <small>Mampad, Malappuram, Kerala</small>
+      </div>
+
+      <div class="content-card">
+        <div class="event-icon">📞</div>
+        <h3>Coordinator</h3>
+        <p class="contact-person-name">Edvn</p>
+        <div class="contact-actions">
+          <a href="tel:+919645083674" class="contact-action-btn call-btn">
+            📞 Call Alonza
+          </a>
+          <a href="https://api.whatsapp.com/send?phone=919645083674&text=Hello%20Edvn!%20%F0%9F%98%8A%20Greetings!%20I%E2%80%99m%20really%20curious%20to%20learn%20more%20about%20ALONZA%2026%20at%20MES%20Mampad%20College.%20Can%20you%20share%20the%20details%3F"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="contact-action-btn chat-btn">
+            💬 Chat with Alonza
+          </a>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <div class="event-icon">📧</div>
+        <h3>Email</h3>
+        <p>
+          <a href="mailto:alonza.mes.26@gmail.com"
+             style="color: #141416; font-weight: bold; text-decoration: none;">
+            alonza.mes.26@gmail.com
+          </a>
+        </p>
+        <small>Official Event Desk</small>
+      </div>
+
+      <div class="content-card">
+        <div class="event-icon">📱</div>
+        <h3>Instagram</h3>
+        <p>@alonza.26</p>
+        <small>
+          <a href="https://www.instagram.com/alonza.26/"
+             target="_blank"
+             rel="noopener noreferrer"
+             style="color: #9a7b1c; font-weight: bold; text-decoration: none;">
+            Follow for Live Updates ↗
+          </a>
+        </small>
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+  <h2>ALONZA <span>26</span></h2>
+
+  <p>
+    Department of Mathematics<br>
+    MES Mampad College (Autonomous)
+  </p>
+
+  <a href="https://www.instagram.com/alonza.26/"
+     target="_blank" rel="noopener noreferrer">
+    Instagram @alonza.26
+  </a>
+
+  <p class="copyright">
+    © 2026 ALONZA 26. All Rights Reserved.
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
